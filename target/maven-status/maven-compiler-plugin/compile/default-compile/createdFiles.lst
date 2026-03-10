@@ -1,0 +1,5 @@
+com\klef\fsad\exam\model\Restaurant.class
+com\klef\fsad\exam\service\RestaurantService.class
+com\klef\fsad\exam\controller\RestaurantController.class
+com\klef\fsad\exam\repository\RestaurantRepository.class
+com\klef\fsad\exam\FsadExamApplication.class
